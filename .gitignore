@@ -1,0 +1,21 @@
+# Only portable sources belong in Git.
+*
+!/.gitignore
+!/README.md
+!/ask-SKILL.md
+!/contract.py
+!/design-SKILL.md
+!/dev-SKILL.md
+!/instructions.md
+!/local_state.py
+!/release-SKILL.md
+!/review-SKILL.md
+!/test-SKILL.md
+!/todo-SKILL.md
+!/todo.py
+!/verify.py
+!/workflow.py
+!/worktree.py
+.local/
+.env*
+__pycache__/
